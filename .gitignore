@@ -30,3 +30,6 @@ data/labels/*
 # OS files
 .DS_Store
 Thumbs.db
+
+# YOLO generated prediction and training outputs
+runs/
