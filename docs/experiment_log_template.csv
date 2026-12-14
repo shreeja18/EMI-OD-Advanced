@@ -1,0 +1,1 @@
+experiment_id, date, dataset_version, split, model_weights, image_size, confidence_threshold, iou_threshold, device, precision, recall, map50, map50_95, latency_ms, notes
